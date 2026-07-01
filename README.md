@@ -1,6 +1,5 @@
 #  Personalized Credit Offer Ranking (NDCG@5)
 
-> **Статус:** 🏁 Соревнование завершено (Read-only)
 > **Задача:** Ранжирование кредитных предложений для максимизации ожидаемой прибыли банка.
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)
@@ -35,7 +34,7 @@ $$ \text{Ожидаемая прибыль} = P(\text{отклик}) \times \tex
 
 | Модель | Objective / Loss | Метрика | Best Iteration | Val NDCG@5 |
 | :--- | :--- | :--- | :--- | :--- |
-| **CatBoostRanker** | `PairLogit` | `NDCG:top=5` | 1099 | **0.9029** 🏆 |
+| **CatBoostRanker** | `PairLogit` | `NDCG:top=5` | 1099 | **0.9029**  |
 | **LightGBM** | `lambdarank` | `ndcg` | 355 | 0.8933 |
 
 * **CatBoost** показал себя лучше благодаря встроенной поддержке категориальных признаков и алгоритму `PairLogit`, который оптимизирует вероятность того, что релевантный объект будет ранжирован выше нерелевантного в паре.
